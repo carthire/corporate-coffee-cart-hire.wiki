@@ -1,5 +1,3 @@
-# How Can Thoughtful Refreshments Help Employees Feel More Valued?
-
 ## Create a More Welcoming Workplace Experience
 
 Small gestures can make a meaningful difference to how employees experience workplace events and celebrations. [Corporate coffee cart hire](https://carthire.com.au/) can provide freshly prepared beverages while creating a relaxed, welcoming environment for staff. Whether used for a team morning tea, employee appreciation event, workplace celebration, training day, or corporate function, thoughtful refreshments can show employees that their comfort and contribution are appreciated.
